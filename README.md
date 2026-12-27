@@ -1,210 +1,67 @@
 # ADAS-System
-Advanced Driver Assistance System using OpenCV, PyTorch and YOLOv8
-# 🚗 Advanced Driver Assistance System (ADAS)
 
-> A real-time Advanced Driver Assistance System (ADAS) built using **Python**, **OpenCV**, **NumPy**, **PyTorch**, and **YOLOv8** for vehicle detection, tracking, and road scene analysis.
+Computer-vision prototype for Advanced Driver Assistance Systems (ADAS), exploring road-scene analysis using Python, OpenCV, NumPy, PyTorch, YOLOv8 and ByteTrack.
 
-![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
-![OpenCV](https://img.shields.io/badge/OpenCV-5.0-green?logo=opencv)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.13-red?logo=pytorch)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-orange)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+## Project status
 
----
+**Public repository: documentation only.** The current branch contains this README, a license and a Git ignore file. The prototype scripts, dependency file, example videos and output images previously described here have not been committed to this repository. The project is therefore not currently runnable from this public checkout, and performance and safety claims are not independently verified here.
 
-# 📖 About
+## Project scope
 
-This project demonstrates the fundamentals of an Advanced Driver Assistance System (ADAS) using modern Computer Vision and Deep Learning techniques.
+The prototype documentation covers the following capabilities and experiments:
 
-The system processes dashboard camera footage in real time to detect road users, estimate their distance, track moving vehicles, and provide visual safety warnings.
+- Road-scene image and video processing
+- Vehicle and pedestrian detection with YOLOv8
+- Multi-object tracking with ByteTrack and vehicle counting
+- Approximate distance estimation and forward-collision warning concepts
+- Lane detection
+- Output-video recording and FPS monitoring
 
-This project is part of my learning journey in:
+These are the documented project scope, not a claim that all features are available or validated in the current public repository.
 
-- 🤖 Robotics
-- 🚗 Autonomous Systems
-- 👁 Computer Vision
-- 🧠 Artificial Intelligence
-- ⚙ Embedded Systems
+## Technology stack
 
----
+| Technology | Intended role |
+| --- | --- |
+| Python | Application development |
+| OpenCV | Image and video processing |
+| NumPy | Numerical computation |
+| PyTorch / YOLOv8 | Deep-learning object detection |
+| ByteTrack | Multi-object tracking |
 
-# ✨ Features
-
-- 🚗 Vehicle Detection
-- 🚌 Bus Detection
-- 🚛 Truck Detection
-- 🚶 Person Detection
-- 🎯 Object Tracking (ByteTrack)
-- 📊 Vehicle Counting
-- 📏 Distance Estimation
-- ⚠ Forward Collision Warning
-- 🛣 Lane Detection
-- 🎥 Video Processing
-- 📹 Save Output Video
-- ⚡ FPS Monitoring
-
----
-
-# 🛠 Tech Stack
-
-| Technology | Purpose |
-|------------|---------|
-| Python | Programming Language |
-| OpenCV | Image Processing |
-| NumPy | Numerical Computing |
-| PyTorch | Deep Learning Backend |
-| YOLOv8 | Object Detection |
-| ByteTrack | Multi-Object Tracking |
-
----
-
-# 📂 Project Structure
+## Repository structure
 
 ```text
 ADAS-System/
-│
-├── images/
-│   └── road.jpg
-│
-├── outputs/
-│   ├── output.mp4
-│   └── output_v5.mp4
-│
-├── videos/
-│   └── road.mp4
-│
-├── adas_v2.py
-├── adas_v3.py
-├── adas_v4_tracking.py
-├── adas_v4_2.py
-├── adas_v5_lane_detection.py
-│
-├── requirements.txt
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
----
-
-# 🚀 Installation
-
-Clone the repository
+Clone the current repository:
 
 ```bash
-git clone https://github.com/sharvaeshyuvaraj-pixel/ADAS-System.git
-```
-
-Go to the project
-
-```bash
+git clone https://github.com/buildwithsharv/ADAS-System.git
 cd ADAS-System
 ```
 
-Install dependencies
+Installation and execution instructions will be added with the actual source and dependency files.
 
-```bash
-pip install -r requirements.txt
-```
+## Next steps
 
----
+1. Publish the source code and reproducible dependencies.
+2. Add representative, shareable test footage and example outputs.
+3. Record measured FPS, detection/tracking results, distance-estimation error and known limitations.
+4. Explore lane-departure warnings, speed estimation, time-to-collision, traffic-sign and traffic-light recognition, blind-spot detection, sensor fusion, bird's-eye-view and ROS 2 integration.
 
-# ▶ Run
+This is an educational computer-vision project, not a production-ready or safety-validated driver-assistance system.
 
-Example:
+## Author
 
-```bash
-python adas_v5_lane_detection.py
-```
+**Sharvaesh Yuvaraj** — Electronics and Instrumentation Engineering student, interested in robotics, autonomous systems, embedded systems and computer vision.
 
----
+[GitHub portfolio](https://github.com/buildwithsharv)
 
-# 📸 Sample Output
+## License
 
-Add screenshots here after running the project.
-
-Example:
-
-```
-images/
-    output1.png
-    output2.png
-```
-
-Then display them like this:
-
-```markdown
-![Output](images/output1.png)
-```
-
----
-
-# 📈 Current Progress
-
-| Version | Status |
-|----------|--------|
-| V1 | ✅ Video Processing |
-| V2 | ✅ YOLO Detection |
-| V3 | ✅ Object Information |
-| V4 | ✅ Object Tracking |
-| V4.2 | ✅ Collision Warning |
-| V5 | ✅ Lane Detection |
-| V6 | 🚧 Planned |
-
----
-
-# 🚀 Future Improvements
-
-- Lane Departure Warning
-- Speed Estimation
-- Traffic Sign Detection
-- Traffic Light Recognition
-- Driver Drowsiness Detection
-- Blind Spot Detection
-- Time To Collision (TTC)
-- Bird's Eye View
-- Sensor Fusion
-- ROS2 Integration
-
----
-
-# 📚 What I Learned
-
-- OpenCV Fundamentals
-- NumPy for Image Processing
-- Deep Learning with PyTorch
-- YOLOv8 Object Detection
-- ByteTrack Tracking
-- Computer Vision Pipeline
-- Video Processing
-- ADAS Fundamentals
-
----
-
-# 👨‍💻 Author
-
-**Sharvaesh Yuvaraj**
-
-Electronics & Instrumentation Engineering Student
-
-Interested in:
-
-- Robotics
-- Autonomous Systems
-- Computer Vision
-- Embedded Systems
-- Artificial Intelligence
-
-GitHub:
-
-https://github.com/sharvaeshyuvaraj-pixel
-
----
-
-# ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
+See [LICENSE](LICENSE).
